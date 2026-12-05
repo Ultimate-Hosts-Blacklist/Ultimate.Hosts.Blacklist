@@ -33,7 +33,7 @@
 ### https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/issues
 
 ##### Version Information #
-#### Version: V2.3898.2026.12.03
+#### Version: V2.3900.2026.12.05
 #### Total IP's: 148,858
 ##### Version Information ##
 
@@ -65826,7 +65826,6 @@ ALL: 104.231.53.93
 ALL: 104.231.151.246
 ALL: 104.231.172.96
 ALL: 104.232.79.22
-ALL: 104.232.103.226
 ALL: 104.233.165.111
 ALL: 104.233.177.93
 ALL: 104.234.216.30
@@ -110616,6 +110615,7 @@ ALL: 185.211.4.111
 ALL: 185.211.48.17
 ALL: 185.211.56.44
 ALL: 185.211.57.115
+ALL: 185.211.88.119
 ALL: 185.211.245.198
 ALL: 185.212.47.102
 ALL: 185.212.148.25
