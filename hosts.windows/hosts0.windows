@@ -34,8 +34,8 @@
 
 
 ##### Version Information #
-#### Version: V2.3902.2026.12.06
-#### Total Hosts: 922,841
+#### Version: V2.3904.2026.12.07
+#### Total Hosts: 923,872
 ##### Version Information ##
 
 # Use this file to prevent your computer or server from connecting to selected
@@ -5158,9 +5158,15 @@
 127.0.0.1 1pass-scim-bridge.newrelic.com
 127.0.0.1 1passvvord.org
 127.0.0.1 1password.apponic.com
+127.0.0.1 1-password.cc
+127.0.0.1 1password.contact
 127.0.0.1 1password.mktoweb.com
+127.0.0.1 1password.vg
 127.0.0.1 1password-login.com
 127.0.0.1 1passwordscim.it.klaviyo.com
+127.0.0.1 1password-vault.co
+127.0.0.1 1password-vault.info
+127.0.0.1 1password-zendesk.cc
 127.0.0.1 1paycoin.com
 127.0.0.1 1pdci.inc.antpool.com
 127.0.0.1 1pdf-sc4n-6a5b.yu7uijh560.workers.dev
@@ -5935,6 +5941,7 @@
 127.0.0.1 1y6r0h8w8p.kameleoon.eu
 127.0.0.1 1y7fa.cc
 127.0.0.1 1y7shtk.tiznmktqel.com
+127.0.0.1 1y69gy2mdzaltz1.icu
 127.0.0.1 1y.api.binance.com
 127.0.0.1 1y.dev.api.binance.com
 127.0.0.1 1y.eu.api.binance.com
@@ -12570,6 +12577,7 @@
 127.0.0.1 4ksir.voluumtrk.com
 127.0.0.1 4ksport.pl
 127.0.0.1 4kspyoz8x.we9ixzz.co
+127.0.0.1 4k-stream-tv01.blogspot.com
 127.0.0.1 4ksx2-myaaa-aaaad-qbstq-cai.raw.ic0.app
 127.0.0.1 4ktiv4si-dana.secaraa.online
 127.0.0.1 4ktvmagazineluiza.ownip.net
@@ -16307,6 +16315,7 @@
 127.0.0.1 5vl8.short.gy
 127.0.0.1 5vlm6-aaaaa-aaaad-qcc5q-cai.ic0.app
 127.0.0.1 5vnhiikt.emltrk.com
+127.0.0.1 5vobauua3ojpklx.icu
 127.0.0.1 5voh.mjt.lu
 127.0.0.1 5vorflug.inq.com
 127.0.0.1 5vorflug.touchcommerce.com
@@ -28289,6 +28298,7 @@
 127.0.0.1 40ceexln7929.com
 127.0.0.1 40cg.com
 127.0.0.1 40ch.com
+127.0.0.1 40d4t4fx.r.us-east-1.awstrack.me
 127.0.0.1 40da18491b5f80f78da41d8aba2e715b-dot-gle9392420309493993.rj.r.appspot.com
 127.0.0.1 40dagenhierennu.nl
 127.0.0.1 40dc50c5.huaiyinshuxia.cn
@@ -64365,6 +64375,7 @@
 127.0.0.1 1672981.fls.doubleclick.net
 127.0.0.1 1685037.fls.doubleclick.net
 127.0.0.1 1686688.tj.cn
+127.0.0.1 1688360.cc
 127.0.0.1 1693182.sedoparking.com
 127.0.0.1 1696847.fls.doubleclick.net
 127.0.0.1 1697160.fls.doubleclick.net
@@ -84188,6 +84199,7 @@
 127.0.0.1 162-55-168-133.cprapid.com
 127.0.0.1 163-182-170-21.static.as40244.net
 127.0.0.1 164-90-131-202.cprapid.com
+127.0.0.1 165-154-235-16.cprapid.com
 127.0.0.1 165-227-213-18.cprapid.com
 127.0.0.1 16583267894-sky.glitch.me
 127.0.0.1 167-172-76-151.cprapid.com
@@ -98125,6 +98137,7 @@
 127.0.0.1 aaqioq233.weebly.com
 127.0.0.1 aaqiw.kl76dc.cn
 127.0.0.1 aaqkadmzymuzytfklwnmntmtngq5yi04mzdlltu4nzq5mznlyte3oaaqak6.s3.eu-west-2.amazonaws.com
+127.0.0.1 aaqkadnmmwuxntg2l.apiaccoumtsvcdocushare.icu
 127.0.0.1 aaqkxovdbxceyscjlalshyzcri-dot-gleowayel400503.uc.r.appspot.com
 127.0.0.1 aaqmyvtvpr.duckdns.org
 127.0.0.1 aaqoalwsmendufy.weebly.com
@@ -103826,6 +103839,7 @@
 127.0.0.1 account.verve.com
 127.0.0.1 account.webaccess-email.com
 127.0.0.1 account.webmail.secures.konnakothacca.com
+127.0.0.1 account.weeklykidscoop.com
 127.0.0.1 account.whittaker-assistance.com
 127.0.0.1 account.wine
 127.0.0.1 account.wozbtc.com
@@ -107075,6 +107089,7 @@
 127.0.0.1 acikmobilldenizv2.tk
 127.0.0.1 acikv2denizislerimlerinizonline.giize.com
 127.0.0.1 acilebanon.com
+127.0.0.1 acilfov.ro
 127.0.0.1 acilsxwebp.duckdns.org
 127.0.0.1 acilyapiguclendirme.com
 127.0.0.1 acim-28031796.firebaseapp.com
@@ -107795,7 +107810,6 @@
 127.0.0.1 act.tt.omtrdc.net
 127.0.0.1 act.us.api.binance.com
 127.0.0.1 act.us.bitcoin.com
-127.0.0.1 acta.ai
 127.0.0.1 act-actions.my.id
 127.0.0.1 act-aletaharrop6298.pages.dev
 127.0.0.1 actamazadmincenter.com
@@ -109085,6 +109099,7 @@
 127.0.0.1 acute-zinc-lantana.glitch.me
 127.0.0.1 acutsprod.112.2o7.net
 127.0.0.1 acutyq9ppsz5m5edmjb0q9pxvbeb49paq6dushvtst8ze.vercel.app
+127.0.0.1 acuvuemoist.my
 127.0.0.1 ac-v1.presage.io
 127.0.0.1 acv.dwahler.filter.clickbank.net
 127.0.0.1 acv.ladsp.com
@@ -114870,6 +114885,7 @@
 127.0.0.1 admin.omegapool.cc
 127.0.0.1 admin.oolcqh.com
 127.0.0.1 admin.optmistic.com
+127.0.0.1 admin.oraaapp.com
 127.0.0.1 admin.os.sparkpool.com
 127.0.0.1 admin.pageboosthub.xyz
 127.0.0.1 admin.pandaminer.com
@@ -129800,7 +129816,6 @@
 127.0.0.1 ai3pe.affise.com
 127.0.0.1 ai3pe.g2afse.com
 127.0.0.1 ai3utom7oc5uufxmq4sow0gkon.wusps.xyz
-127.0.0.1 ai4ehr.com
 127.0.0.1 ai7o9n31t8.arch-painting.com
 127.0.0.1 ai08-ejpt12.xyz
 127.0.0.1 ai08-ziq142.xyz
@@ -130407,6 +130422,7 @@
 127.0.0.1 aierudkaqwertyuiopski.xyz
 127.0.0.1 ai-eryany.github.io
 127.0.0.1 aiewu.minero.pw
+127.0.0.1 ai-exodus.gr.com
 127.0.0.1 aiexpres8666.cc
 127.0.0.1 aiext.ml
 127.0.0.1 aiexxkcfvf.duckdns.org
@@ -130776,6 +130792,7 @@
 127.0.0.1 aintnothingtoit.com
 127.0.0.1 ainunfashion.xyz
 127.0.0.1 ainvestments.com
+127.0.0.1 ainwteh.com
 127.0.0.1 aio.coinlab.biz
 127.0.0.1 aio.lp.mydas.mobi
 127.0.0.1 aio.mine2.live
@@ -137403,20 +137420,3 @@
 127.0.0.1 alkhobraa.com
 127.0.0.1 alkhuloodeng.com
 127.0.0.1 alkicker.filter.clickbank.net
-127.0.0.1 alkifence.reachlocal.com
-127.0.0.1 alkim.co
-127.0.0.1 alkimicas.ck.page
-127.0.0.1 alkimsol.com.mx
-127.0.0.1 alkingana70.000webhostapp.com
-127.0.0.1 alkira.mktoweb.com
-127.0.0.1 alkislar.onesignal.com
-127.0.0.1 alkitab.media
-127.0.0.1 alkitching.co.uk
-127.0.0.1 alkjfaslk.ga
-127.0.0.1 alkjglkr.cc
-127.0.0.1 alkjsm.wolsd.my.id
-127.0.0.1 a-lkkfsgdgqsrsqsdsfcomtr.com
-127.0.0.1 alkkjnrehzgrgpuo-dot-millinium.ey.r.appspot.com
-127.0.0.1 alkmaar.top
-127.0.0.1 alkncreative.com
-127.0.0.1 alknpicnh.000webhostapp.com

@@ -34,8 +34,8 @@
 
 
 ##### Version Information #
-#### Version: V2.3902.2026.12.06
-#### Total Hosts: 922,841
+#### Version: V2.3904.2026.12.07
+#### Total Hosts: 923,872
 ##### Version Information ##
 
 # Use this file to prevent your computer or server from connecting to selected
@@ -5162,9 +5162,15 @@ fe80::1%lo0 localhost
 0.0.0.0 1pass-scim-bridge.newrelic.com
 0.0.0.0 1passvvord.org
 0.0.0.0 1password.apponic.com
+0.0.0.0 1-password.cc
+0.0.0.0 1password.contact
 0.0.0.0 1password.mktoweb.com
+0.0.0.0 1password.vg
 0.0.0.0 1password-login.com
 0.0.0.0 1passwordscim.it.klaviyo.com
+0.0.0.0 1password-vault.co
+0.0.0.0 1password-vault.info
+0.0.0.0 1password-zendesk.cc
 0.0.0.0 1paycoin.com
 0.0.0.0 1pdci.inc.antpool.com
 0.0.0.0 1pdf-sc4n-6a5b.yu7uijh560.workers.dev
@@ -5939,6 +5945,7 @@ fe80::1%lo0 localhost
 0.0.0.0 1y6r0h8w8p.kameleoon.eu
 0.0.0.0 1y7fa.cc
 0.0.0.0 1y7shtk.tiznmktqel.com
+0.0.0.0 1y69gy2mdzaltz1.icu
 0.0.0.0 1y.api.binance.com
 0.0.0.0 1y.dev.api.binance.com
 0.0.0.0 1y.eu.api.binance.com
@@ -12574,6 +12581,7 @@ fe80::1%lo0 localhost
 0.0.0.0 4ksir.voluumtrk.com
 0.0.0.0 4ksport.pl
 0.0.0.0 4kspyoz8x.we9ixzz.co
+0.0.0.0 4k-stream-tv01.blogspot.com
 0.0.0.0 4ksx2-myaaa-aaaad-qbstq-cai.raw.ic0.app
 0.0.0.0 4ktiv4si-dana.secaraa.online
 0.0.0.0 4ktvmagazineluiza.ownip.net
@@ -16311,6 +16319,7 @@ fe80::1%lo0 localhost
 0.0.0.0 5vl8.short.gy
 0.0.0.0 5vlm6-aaaaa-aaaad-qcc5q-cai.ic0.app
 0.0.0.0 5vnhiikt.emltrk.com
+0.0.0.0 5vobauua3ojpklx.icu
 0.0.0.0 5voh.mjt.lu
 0.0.0.0 5vorflug.inq.com
 0.0.0.0 5vorflug.touchcommerce.com
@@ -28293,6 +28302,7 @@ fe80::1%lo0 localhost
 0.0.0.0 40ceexln7929.com
 0.0.0.0 40cg.com
 0.0.0.0 40ch.com
+0.0.0.0 40d4t4fx.r.us-east-1.awstrack.me
 0.0.0.0 40da18491b5f80f78da41d8aba2e715b-dot-gle9392420309493993.rj.r.appspot.com
 0.0.0.0 40dagenhierennu.nl
 0.0.0.0 40dc50c5.huaiyinshuxia.cn
@@ -64369,6 +64379,7 @@ fe80::1%lo0 localhost
 0.0.0.0 1672981.fls.doubleclick.net
 0.0.0.0 1685037.fls.doubleclick.net
 0.0.0.0 1686688.tj.cn
+0.0.0.0 1688360.cc
 0.0.0.0 1693182.sedoparking.com
 0.0.0.0 1696847.fls.doubleclick.net
 0.0.0.0 1697160.fls.doubleclick.net
@@ -84192,6 +84203,7 @@ fe80::1%lo0 localhost
 0.0.0.0 162-55-168-133.cprapid.com
 0.0.0.0 163-182-170-21.static.as40244.net
 0.0.0.0 164-90-131-202.cprapid.com
+0.0.0.0 165-154-235-16.cprapid.com
 0.0.0.0 165-227-213-18.cprapid.com
 0.0.0.0 16583267894-sky.glitch.me
 0.0.0.0 167-172-76-151.cprapid.com
@@ -98129,6 +98141,7 @@ fe80::1%lo0 localhost
 0.0.0.0 aaqioq233.weebly.com
 0.0.0.0 aaqiw.kl76dc.cn
 0.0.0.0 aaqkadmzymuzytfklwnmntmtngq5yi04mzdlltu4nzq5mznlyte3oaaqak6.s3.eu-west-2.amazonaws.com
+0.0.0.0 aaqkadnmmwuxntg2l.apiaccoumtsvcdocushare.icu
 0.0.0.0 aaqkxovdbxceyscjlalshyzcri-dot-gleowayel400503.uc.r.appspot.com
 0.0.0.0 aaqmyvtvpr.duckdns.org
 0.0.0.0 aaqoalwsmendufy.weebly.com
@@ -103830,6 +103843,7 @@ fe80::1%lo0 localhost
 0.0.0.0 account.verve.com
 0.0.0.0 account.webaccess-email.com
 0.0.0.0 account.webmail.secures.konnakothacca.com
+0.0.0.0 account.weeklykidscoop.com
 0.0.0.0 account.whittaker-assistance.com
 0.0.0.0 account.wine
 0.0.0.0 account.wozbtc.com
@@ -107079,6 +107093,7 @@ fe80::1%lo0 localhost
 0.0.0.0 acikmobilldenizv2.tk
 0.0.0.0 acikv2denizislerimlerinizonline.giize.com
 0.0.0.0 acilebanon.com
+0.0.0.0 acilfov.ro
 0.0.0.0 acilsxwebp.duckdns.org
 0.0.0.0 acilyapiguclendirme.com
 0.0.0.0 acim-28031796.firebaseapp.com
@@ -107799,7 +107814,6 @@ fe80::1%lo0 localhost
 0.0.0.0 act.tt.omtrdc.net
 0.0.0.0 act.us.api.binance.com
 0.0.0.0 act.us.bitcoin.com
-0.0.0.0 acta.ai
 0.0.0.0 act-actions.my.id
 0.0.0.0 act-aletaharrop6298.pages.dev
 0.0.0.0 actamazadmincenter.com
@@ -109089,6 +109103,7 @@ fe80::1%lo0 localhost
 0.0.0.0 acute-zinc-lantana.glitch.me
 0.0.0.0 acutsprod.112.2o7.net
 0.0.0.0 acutyq9ppsz5m5edmjb0q9pxvbeb49paq6dushvtst8ze.vercel.app
+0.0.0.0 acuvuemoist.my
 0.0.0.0 ac-v1.presage.io
 0.0.0.0 acv.dwahler.filter.clickbank.net
 0.0.0.0 acv.ladsp.com
@@ -114874,6 +114889,7 @@ fe80::1%lo0 localhost
 0.0.0.0 admin.omegapool.cc
 0.0.0.0 admin.oolcqh.com
 0.0.0.0 admin.optmistic.com
+0.0.0.0 admin.oraaapp.com
 0.0.0.0 admin.os.sparkpool.com
 0.0.0.0 admin.pageboosthub.xyz
 0.0.0.0 admin.pandaminer.com
@@ -129804,7 +129820,6 @@ fe80::1%lo0 localhost
 0.0.0.0 ai3pe.affise.com
 0.0.0.0 ai3pe.g2afse.com
 0.0.0.0 ai3utom7oc5uufxmq4sow0gkon.wusps.xyz
-0.0.0.0 ai4ehr.com
 0.0.0.0 ai7o9n31t8.arch-painting.com
 0.0.0.0 ai08-ejpt12.xyz
 0.0.0.0 ai08-ziq142.xyz
@@ -130411,6 +130426,7 @@ fe80::1%lo0 localhost
 0.0.0.0 aierudkaqwertyuiopski.xyz
 0.0.0.0 ai-eryany.github.io
 0.0.0.0 aiewu.minero.pw
+0.0.0.0 ai-exodus.gr.com
 0.0.0.0 aiexpres8666.cc
 0.0.0.0 aiext.ml
 0.0.0.0 aiexxkcfvf.duckdns.org
@@ -130780,6 +130796,7 @@ fe80::1%lo0 localhost
 0.0.0.0 aintnothingtoit.com
 0.0.0.0 ainunfashion.xyz
 0.0.0.0 ainvestments.com
+0.0.0.0 ainwteh.com
 0.0.0.0 aio.coinlab.biz
 0.0.0.0 aio.lp.mydas.mobi
 0.0.0.0 aio.mine2.live
@@ -138013,7 +138030,6 @@ fe80::1%lo0 localhost
 0.0.0.0 allegro.x30y19p313.pl
 0.0.0.0 allegro.xshkj.cn
 0.0.0.0 allegro.zakup58390x.pl
-0.0.0.0 allegro.zfsr.pl
 0.0.0.0 allegro-accounting.com
 0.0.0.0 allegro-allegro.bannerflow.com
 0.0.0.0 allegro-apk.net
@@ -151805,9 +151821,11 @@ fe80::1%lo0 localhost
 0.0.0.0 andrewpickenscollins.com
 0.0.0.0 andrewrobertsllc.info
 0.0.0.0 andrewsilvaa.com
+0.0.0.0 andrewsisfederal.com
 0.0.0.0 andrewsmcmeel-tagan.adlightning.com
 0.0.0.0 andrewsmedia.leadpages.co
 0.0.0.0 andrew-smith-photography.ck.page
+0.0.0.0 andrewsrobinson.com
 0.0.0.0 andrews-scared-different-anatomy.trycloudflare.com
 0.0.0.0 andrewsteave.cf
 0.0.0.0 andrewstoeten.com
@@ -154112,18 +154130,3 @@ fe80::1%lo0 localhost
 0.0.0.0 anres.com.promakeupbyelizabeth.com
 0.0.0.0 anr-hotel.world
 0.0.0.0 anridj.clickfunnels.com
-0.0.0.0 anrisa.nl
-0.0.0.0 anritsu7-px.rtrk.com
-0.0.0.0 anritsu11-px.rtrk.com
-0.0.0.0 anritsuemealtd.mktoweb.com
-0.0.0.0 anriuddha1.github.io
-0.0.0.0 anrj007.github.io
-0.0.0.0 anrjjgszmyznpbrzgmwkpymhqu-dot-project2-297402.rj.r.appspot.com
-0.0.0.0 anrkoatxbj.duckdns.org
-0.0.0.0 anrmsicdkwcibemf-dot-millinium.ey.r.appspot.com
-0.0.0.0 anr-nametools-app-prod-2j3fwppuia-uc.a.run.app
-0.0.0.0 anr-nametools-app-stag-2j3fwppuia-uc.a.run.app
-0.0.0.0 anrnz.bv41.com
-0.0.0.0 anrotradingsc.com
-0.0.0.0 anrremovals.co.za
-0.0.0.0 anrstncikndejnno-dot-millinium.ey.r.appspot.com
