@@ -33,8 +33,8 @@
 ### https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/issues
 
 ##### Version Information #
-#### Version: V2.3904.2026.12.07
-#### Total IP's: 148,861
+#### Version: V2.3906.2026.12.08
+#### Total IP's: 148,859
 ##### Version Information ##
 
 # ##### START hosts.deny Block List # DO NOT EDIT #####
@@ -20435,7 +20435,6 @@ ALL: 51.75.17.228
 ALL: 51.75.23.87
 ALL: 51.75.23.242
 ALL: 51.75.27.239
-ALL: 51.75.29.61
 ALL: 51.75.32.132
 ALL: 51.75.37.173
 ALL: 51.75.53.115
@@ -92172,7 +92171,6 @@ ALL: 167.99.232.199
 ALL: 167.99.233.39
 ALL: 167.99.234.58
 ALL: 167.99.234.188
-ALL: 167.99.235.251
 ALL: 167.99.238.72
 ALL: 167.99.238.98
 ALL: 167.99.238.154

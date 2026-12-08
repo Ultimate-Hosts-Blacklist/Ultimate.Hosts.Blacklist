@@ -1,3 +1,16 @@
+ALL: origin.www.channeladvisor.com
+ALL: origin.www.mediamind.com
+ALL: origin.xtlo.net
+ALL: origin.yieldlab.de
+ALL: origin.yieldlab.net
+ALL: origin.zdbb.net
+ALL: origin-a.tribalfusion.com
+ALL: origin-abrtp2-cdn.marketo.com
+ALL: origin-acdn.newshuntads.com
+ALL: originade.clmbtech.com
+ALL: originadeclksssl.clmbtech.com
+ALL: origin-adeffx.comscore.com
+ALL: origin-adeffx-api.comscore.com
 ALL: originadengx.clmbtech.com
 ALL: originadessl.clmbtech.com
 ALL: originadesslngx.clmbtech.com
@@ -169781,10 +169794,3 @@ ALL: us-west-2.nonprod.nielsencollections.com
 ALL: us-west-2.prd.data.aws.fwmrm.net
 ALL: us-west-2.prd.ui.aws.fwmrm.net
 ALL: us-west-2.prod15.rlets.com
-ALL: us-west-2.prod.aws.keen.io
-ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
-ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
-ALL: us-west-2.prod.pw.analytics.console.aws.a2z.com
-ALL: us-west-2.prod.skywave.jetstream.advertising.a2z.com
-ALL: us-west-2.prod.testarossa.demand-tools.advertising.a2z.com
-ALL: us-west-2.prod.tpasp-tag-processing.advertising.a2z.com

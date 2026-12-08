@@ -1,3 +1,10 @@
+ALL: us-west-2.prod.aws.keen.io
+ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
+ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
+ALL: us-west-2.prod.pw.analytics.console.aws.a2z.com
+ALL: us-west-2.prod.skywave.jetstream.advertising.a2z.com
+ALL: us-west-2.prod.testarossa.demand-tools.advertising.a2z.com
+ALL: us-west-2.prod.tpasp-tag-processing.advertising.a2z.com
 ALL: us-west-2.profile-api.ads.linkedin.com
 ALL: us-west-2.profile-api-dev.ads.linkedin.com
 ALL: us-west-2.rowdy.callrail.com
@@ -47297,6 +47304,7 @@ ALL: www.avatari.adx1.com
 ALL: www.avazutracking.net
 ALL: www.avbtrk.com
 ALL: www.avcute.com
+ALL: www.avdvdrar.blogspot.com
 ALL: www.avdvdrar.com
 ALL: www.avenuea.com
 ALL: www.aveprize.com
@@ -47306,7 +47314,6 @@ ALL: www.avgpctuneup2019.info
 ALL: www.avidabank.com
 ALL: www.avidly.com
 ALL: www.avilagtitkai.com
-ALL: www.av-io.blogspot.com
 ALL: www.aviodg.eu
 ALL: www.avis.cm
 ALL: www.avita.net.pl
@@ -51240,7 +51247,6 @@ ALL: www.dcshoespolska.com
 ALL: www.dc-storm.com
 ALL: www.dcxservice.com
 ALL: www.dd3s.000webhostapp.com
-ALL: www.ddaccesorios.com
 ALL: www.ddd.adx1.com
 ALL: www.dddcc.com
 ALL: www.dddverlag.leadpages.co
@@ -53402,6 +53408,7 @@ ALL: www.filecraft.org
 ALL: www.filefortune.com
 ALL: www.filehog.com
 ALL: www.filemirror.org
+ALL: www.fileroot.blogspot.com
 ALL: www.filesaversecure.000webhostapp.com
 ALL: www.fileserver.adx1.com
 ALL: www.filesmoster.com
@@ -53706,6 +53713,7 @@ ALL: www.fpcpopunder.com
 ALL: www.fpctraffic2.com
 ALL: www.fpctraffic.com
 ALL: www.fpea.org
+ALL: www.fpvjp777.blogspot.com
 ALL: www.fqtag.com
 ALL: www.fr
 ALL: www.fr.2.cqcounter.com
@@ -55470,6 +55478,7 @@ ALL: www.hothardwarecom.skimlinks.com
 ALL: www.hothome.info
 ALL: www.hothot.info
 ALL: www.hotjar.com
+ALL: www.hotjav1.blogspot.com
 ALL: www.hotkeys.com
 ALL: www.hotlog.ru
 ALL: www.hotmaaail.com
@@ -55737,7 +55746,6 @@ ALL: www.ido3.com
 ALL: www.idolax.com
 ALL: www.idolhairsalon.com
 ALL: www.idolight.net
-ALL: www.idoliso.blogspot.com
 ALL: www.idrove.it
 ALL: www.ids.ad.gt
 ALL: www.ids.dev.ad.gt
@@ -56437,6 +56445,7 @@ ALL: www.javbooks.com
 ALL: www.javbus.com
 ALL: www.javdirect.com
 ALL: www.javeal.com
+ALL: www.javeat.com
 ALL: www.jav-fan.com
 ALL: www.javfilm.tv
 ALL: www.jav-films.com
@@ -58888,6 +58897,7 @@ ALL: www.movable-ink-2183.com
 ALL: www.movad.net
 ALL: www.move2012.info
 ALL: www.movie-6.net
+ALL: www.movie18sexy.blogspot.com
 ALL: www.movie24k.info
 ALL: www.movie.allursolve.com
 ALL: www.movieblaze.com
@@ -67689,7 +67699,6 @@ ALL: www.worldfreemovies.com
 ALL: www.worldgravity.com
 ALL: www.worldhottestbats.com
 ALL: www.worldindata.org
-ALL: www.worldjav.net
 ALL: www.world-life.info
 ALL: www.worldlyric.com
 ALL: www.worldmathdays.com
@@ -104402,7 +104411,6 @@ ALL: 51.75.17.228
 ALL: 51.75.23.87
 ALL: 51.75.23.242
 ALL: 51.75.27.239
-ALL: 51.75.29.61
 ALL: 51.75.32.132
 ALL: 51.75.37.173
 ALL: 51.75.53.115
@@ -176139,7 +176147,6 @@ ALL: 167.99.232.199
 ALL: 167.99.233.39
 ALL: 167.99.234.58
 ALL: 167.99.234.188
-ALL: 167.99.235.251
 ALL: 167.99.238.72
 ALL: 167.99.238.98
 ALL: 167.99.238.154
