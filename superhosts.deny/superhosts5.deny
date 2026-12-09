@@ -1,6 +1,3 @@
-ALL: us-west-2.prod.aws.keen.io
-ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
-ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.pw.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.skywave.jetstream.advertising.a2z.com
 ALL: us-west-2.prod.testarossa.demand-tools.advertising.a2z.com
@@ -6591,6 +6588,7 @@ ALL: vivantis.zooartpl.shop
 ALL: vivantisc.top
 ALL: vivantisro.bmstoress.uk
 ALL: vivantis-ro.sbs
+ALL: vivantis-shoopro.sbs
 ALL: vivara.gr.com
 ALL: vivatbet.gr.com
 ALL: vivats.org
@@ -47304,7 +47302,7 @@ ALL: www.avatari.adx1.com
 ALL: www.avazutracking.net
 ALL: www.avbtrk.com
 ALL: www.avcute.com
-ALL: www.avdvdrar.blogspot.com
+ALL: www.avdvdiso.blogspot.com
 ALL: www.avdvdrar.com
 ALL: www.avenuea.com
 ALL: www.aveprize.com
@@ -47314,13 +47312,13 @@ ALL: www.avgpctuneup2019.info
 ALL: www.avidabank.com
 ALL: www.avidly.com
 ALL: www.avilagtitkai.com
+ALL: www.av-io.blogspot.com
 ALL: www.aviodg.eu
 ALL: www.avis.cm
 ALL: www.avita.net.pl
 ALL: www.avlang9.info
 ALL: www.avlang17.info
 ALL: www.av-lib.com
-ALL: www.avlibrarysex.blogspot.com
 ALL: www.avnads.com
 ALL: www.avoadsservices.com
 ALL: www.avocarrot.com
@@ -53713,7 +53711,6 @@ ALL: www.fpcpopunder.com
 ALL: www.fpctraffic2.com
 ALL: www.fpctraffic.com
 ALL: www.fpea.org
-ALL: www.fpvjp777.blogspot.com
 ALL: www.fqtag.com
 ALL: www.fr
 ALL: www.fr.2.cqcounter.com
@@ -55478,7 +55475,6 @@ ALL: www.hothardwarecom.skimlinks.com
 ALL: www.hothome.info
 ALL: www.hothot.info
 ALL: www.hotjar.com
-ALL: www.hotjav1.blogspot.com
 ALL: www.hotkeys.com
 ALL: www.hotlog.ru
 ALL: www.hotmaaail.com
@@ -56415,6 +56411,7 @@ ALL: www.japan.inmobi.com
 ALL: www.japan.sso.adx1.com
 ALL: www.japaneseidolvideo.blogspot.com
 ALL: www.japanesevehicles.us
+ALL: www.japaniso4u.blogspot.com
 ALL: www.japan-videos.com
 ALL: www.japscat.org
 ALL: www.japtron.es
@@ -56445,7 +56442,6 @@ ALL: www.javbooks.com
 ALL: www.javbus.com
 ALL: www.javdirect.com
 ALL: www.javeal.com
-ALL: www.javeat.com
 ALL: www.jav-fan.com
 ALL: www.javfilm.tv
 ALL: www.jav-films.com
@@ -58897,7 +58893,6 @@ ALL: www.movable-ink-2183.com
 ALL: www.movad.net
 ALL: www.move2012.info
 ALL: www.movie-6.net
-ALL: www.movie18sexy.blogspot.com
 ALL: www.movie24k.info
 ALL: www.movie.allursolve.com
 ALL: www.movieblaze.com
@@ -67699,6 +67694,7 @@ ALL: www.worldfreemovies.com
 ALL: www.worldgravity.com
 ALL: www.worldhottestbats.com
 ALL: www.worldindata.org
+ALL: www.worldjav.net
 ALL: www.world-life.info
 ALL: www.worldlyric.com
 ALL: www.worldmathdays.com
@@ -76721,7 +76717,6 @@ ALL: yggtorrent.com
 ALL: yggtorrent.lat
 ALL: yggtorrent.org
 ALL: yggtorrent.support
-ALL: yggtorrent.to
 ALL: yggtorrent.top
 ALL: yggv8.icu.domain.name
 ALL: yghh.adj.st
@@ -143791,9 +143786,6 @@ ALL: 95.24.27.245
 ALL: 95.24.34.31
 ALL: 95.24.35.9
 ALL: 95.24.35.79
-ALL: 95.24.35.196
-ALL: 95.24.37.130
-ALL: 95.24.52.60
 ALL: 95.24.56.123
 ALL: 95.24.59.143
 ALL: 95.24.89.146
@@ -230645,7 +230637,6 @@ ALL: 219.147.95.245
 ALL: 219.147.95.246
 ALL: 219.147.238.40
 ALL: 219.147.238.42
-ALL: 219.148.59.154
 ALL: 219.148.123.77
 ALL: 219.154.17.116
 ALL: 219.154.17.117

@@ -1,10 +1,3 @@
-ALL: origin.www.channeladvisor.com
-ALL: origin.www.mediamind.com
-ALL: origin.xtlo.net
-ALL: origin.yieldlab.de
-ALL: origin.yieldlab.net
-ALL: origin.zdbb.net
-ALL: origin-a.tribalfusion.com
 ALL: origin-abrtp2-cdn.marketo.com
 ALL: origin-acdn.newshuntads.com
 ALL: originade.clmbtech.com
@@ -45432,7 +45425,6 @@ ALL: ptosdimonv2.duckdns.org
 ALL: ptosexwpndhpzzuawnkotrbvby-dot-gleowayel400503.uc.r.appspot.com
 ALL: ptoushoa.com
 ALL: ptovesindo.com
-ALL: ptownav.blogspot.jp
 ALL: ptownpooch.com
 ALL: ptp4ever.net
 ALL: ptp22.com
@@ -60717,6 +60709,7 @@ ALL: qweiy-564.webcindario.com
 ALL: qwejhks.vip
 ALL: qweld.vercel.app
 ALL: qwellness.quantummetric.com
+ALL: qwencode.co.com
 ALL: qwepsq.000webhostapp.com
 ALL: qweqaax.duckdns.org
 ALL: qweqecqww.easy.co
@@ -132755,6 +132748,7 @@ ALL: stvpn.thetradedesk.com
 ALL: stvres.000webhostapp.com
 ALL: stvster.000webhostapp.com
 ALL: stvvv.com
+ALL: stw.extreme-down.lifestyle
 ALL: stw.netmng.com
 ALL: stwater.co.uk.102.122.2o7.net
 ALL: stwater.co.uk.ssl.sc.omtrdc.net
@@ -155949,6 +155943,7 @@ ALL: tropo01.webtrekk.net
 ALL: tropo1.webtrekk.net
 ALL: trorstartyio.webflow.io
 ALL: trorzor-login.webflow.io
+ALL: troscan.co.com
 ALL: troso-jepara.000webhostapp.com
 ALL: trosten.jojurdi.com
 ALL: trotamundos.com.pl
@@ -169794,3 +169789,6 @@ ALL: us-west-2.nonprod.nielsencollections.com
 ALL: us-west-2.prd.data.aws.fwmrm.net
 ALL: us-west-2.prd.ui.aws.fwmrm.net
 ALL: us-west-2.prod15.rlets.com
+ALL: us-west-2.prod.aws.keen.io
+ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
+ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
