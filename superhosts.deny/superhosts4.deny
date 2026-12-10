@@ -1,3 +1,4 @@
+ALL: origin-a.tribalfusion.com
 ALL: origin-abrtp2-cdn.marketo.com
 ALL: origin-acdn.newshuntads.com
 ALL: originade.clmbtech.com
@@ -121313,6 +121314,8 @@ ALL: sportisimo.ddeichmann-de.com
 ALL: sportisimo.flyingtiger-dk.shop
 ALL: sportisimo.hoferrat.sbs
 ALL: sportisimo.iiifinestore-rocccc.sbs
+ALL: sportisimo.jyssk.sbs
+ALL: sportisimo.jyssk.shop
 ALL: sportisimo.manorswiss.sbs
 ALL: sportisimo.mrwonderful-esvasfafs.sbs
 ALL: sportisimo.outlcsale.com
@@ -169790,5 +169793,3 @@ ALL: us-west-2.prd.data.aws.fwmrm.net
 ALL: us-west-2.prd.ui.aws.fwmrm.net
 ALL: us-west-2.prod15.rlets.com
 ALL: us-west-2.prod.aws.keen.io
-ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
-ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com

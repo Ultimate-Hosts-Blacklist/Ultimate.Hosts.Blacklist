@@ -1,3 +1,5 @@
+ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
+ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.pw.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.skywave.jetstream.advertising.a2z.com
 ALL: us-west-2.prod.testarossa.demand-tools.advertising.a2z.com
@@ -47312,7 +47314,6 @@ ALL: www.avgpctuneup2019.info
 ALL: www.avidabank.com
 ALL: www.avidly.com
 ALL: www.avilagtitkai.com
-ALL: www.av-io.blogspot.com
 ALL: www.aviodg.eu
 ALL: www.avis.cm
 ALL: www.avita.net.pl
@@ -53406,7 +53407,6 @@ ALL: www.filecraft.org
 ALL: www.filefortune.com
 ALL: www.filehog.com
 ALL: www.filemirror.org
-ALL: www.fileroot.blogspot.com
 ALL: www.filesaversecure.000webhostapp.com
 ALL: www.fileserver.adx1.com
 ALL: www.filesmoster.com
@@ -53858,6 +53858,7 @@ ALL: www.freeserials.com
 ALL: www.freeserials.ws
 ALL: www.freeserver4sharing.info
 ALL: www.freeservicerepairmanual.com
+ALL: www.freesexidols.blogspot.com
 ALL: www.freesexyworld.com
 ALL: www.free-skin-bloods19.dnset.com
 ALL: www.freeskins6.dnset.com
@@ -56409,9 +56410,7 @@ ALL: www.jangoradio.com
 ALL: www.japan.facebook-ads.adtz.com
 ALL: www.japan.inmobi.com
 ALL: www.japan.sso.adx1.com
-ALL: www.japaneseidolvideo.blogspot.com
 ALL: www.japanesevehicles.us
-ALL: www.japaniso4u.blogspot.com
 ALL: www.japan-videos.com
 ALL: www.japscat.org
 ALL: www.japtron.es
@@ -138745,6 +138744,7 @@ ALL: 91.189.182.53
 ALL: 91.189.216.17
 ALL: 91.189.217.252
 ALL: 91.190.85.97
+ALL: 91.191.149.120
 ALL: 91.191.151.99
 ALL: 91.191.158.158
 ALL: 91.191.209.0/24
@@ -143786,6 +143786,9 @@ ALL: 95.24.27.245
 ALL: 95.24.34.31
 ALL: 95.24.35.9
 ALL: 95.24.35.79
+ALL: 95.24.35.196
+ALL: 95.24.37.130
+ALL: 95.24.52.60
 ALL: 95.24.56.123
 ALL: 95.24.59.143
 ALL: 95.24.89.146
@@ -149014,7 +149017,6 @@ ALL: 104.131.21.161
 ALL: 104.131.40.115
 ALL: 104.131.56.42
 ALL: 104.131.81.186
-ALL: 104.131.109.173
 ALL: 104.131.111.233
 ALL: 104.131.143.12
 ALL: 104.131.143.65
@@ -149795,7 +149797,6 @@ ALL: 104.231.53.93
 ALL: 104.231.151.246
 ALL: 104.231.172.96
 ALL: 104.232.79.22
-ALL: 104.232.103.226
 ALL: 104.233.165.111
 ALL: 104.233.177.93
 ALL: 104.234.216.30
@@ -194584,7 +194585,6 @@ ALL: 185.211.4.111
 ALL: 185.211.48.17
 ALL: 185.211.56.44
 ALL: 185.211.57.115
-ALL: 185.211.88.119
 ALL: 185.211.245.198
 ALL: 185.212.47.102
 ALL: 185.212.148.25
@@ -206527,7 +206527,6 @@ ALL: 192.31.55.226
 ALL: 192.31.237.156
 ALL: 192.33.99.190
 ALL: 192.33.156.16
-ALL: 192.34.58.215
 ALL: 192.34.60.79
 ALL: 192.34.61.49
 ALL: 192.34.61.214
@@ -230637,6 +230636,7 @@ ALL: 219.147.95.245
 ALL: 219.147.95.246
 ALL: 219.147.238.40
 ALL: 219.147.238.42
+ALL: 219.148.59.154
 ALL: 219.148.123.77
 ALL: 219.154.17.116
 ALL: 219.154.17.117
@@ -232278,6 +232278,7 @@ ALL: 222.184.241.98
 ALL: 222.185.255.227
 ALL: 222.186.3.73
 ALL: 222.186.12.235
+ALL: 222.186.21.31
 ALL: 222.208.58.55
 ALL: 222.208.125.158
 ALL: 222.208.183.223
