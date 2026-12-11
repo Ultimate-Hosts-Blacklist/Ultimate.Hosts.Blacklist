@@ -1,4 +1,3 @@
-ALL: origin-a.tribalfusion.com
 ALL: origin-abrtp2-cdn.marketo.com
 ALL: origin-acdn.newshuntads.com
 ALL: originade.clmbtech.com
@@ -121332,6 +121331,8 @@ ALL: sportisimooutletssk.shop
 ALL: sportisimos-cz.shop
 ALL: sportisimoshop.com
 ALL: sportisimoskonline.shop
+ALL: sportisimo-store.shop
+ALL: sportisimostore.shop
 ALL: sportisimotop-cz.shop
 ALL: sportkeeda.com
 ALL: sportmovementcentre.com
