@@ -1,4 +1,3 @@
-ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
 ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.pw.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.skywave.jetstream.advertising.a2z.com
@@ -56438,7 +56437,6 @@ ALL: www.javblog.ws
 ALL: www.javbooks.com
 ALL: www.javbus.com
 ALL: www.javeal.com
-ALL: www.javeth.com
 ALL: www.jav-fan.com
 ALL: www.javfilm.tv
 ALL: www.jav-films.com
@@ -56448,7 +56446,6 @@ ALL: www.jav-group.com
 ALL: www.javhard.net
 ALL: www.javhunt.com
 ALL: www.javl10.com
-ALL: www.javlast.com
 ALL: www.jav-legend.com
 ALL: www.javli6.com
 ALL: www.javlib3.com
@@ -104403,6 +104400,7 @@ ALL: 51.75.17.228
 ALL: 51.75.23.87
 ALL: 51.75.23.242
 ALL: 51.75.27.239
+ALL: 51.75.29.61
 ALL: 51.75.32.132
 ALL: 51.75.37.173
 ALL: 51.75.53.115
@@ -114137,7 +114135,6 @@ ALL: 64.72.112.122
 ALL: 64.72.115.130
 ALL: 64.72.235.77
 ALL: 64.74.108.71
-ALL: 64.74.161.57
 ALL: 64.74.197.108
 ALL: 64.74.197.217
 ALL: 64.76.24.94
