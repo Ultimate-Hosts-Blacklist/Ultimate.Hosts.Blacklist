@@ -1,3 +1,9 @@
+ALL: us-west-2.nonprod.nielsencollections.com
+ALL: us-west-2.prd.data.aws.fwmrm.net
+ALL: us-west-2.prd.ui.aws.fwmrm.net
+ALL: us-west-2.prod15.rlets.com
+ALL: us-west-2.prod.aws.keen.io
+ALL: us-west-2.prod.gateway.demand-tools.advertising.a2z.com
 ALL: us-west-2.prod.pr.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.pw.analytics.console.aws.a2z.com
 ALL: us-west-2.prod.skywave.jetstream.advertising.a2z.com
@@ -44050,6 +44056,7 @@ ALL: www.4wheel.de
 ALL: www.4x4brasil.com.br
 ALL: www.4xporn.com
 ALL: www.005.free-counters.co.uk
+ALL: www.5a6g2ko3a.blogspot.com
 ALL: www.5advertise.com
 ALL: www.5avlib.com
 ALL: www.5dimes.com
@@ -46766,6 +46773,7 @@ ALL: www.aplikacja-lnpost.com
 ALL: www.aplikacje24.com
 ALL: www.aplikacjeplay.com
 ALL: www.aplimarathi.com
+ALL: www.aplove5.blogspot.com
 ALL: www.aplsolutionsonline.com
 ALL: www.apm.us-west1.gcp.cloud.es.io
 ALL: www.apmebf.com
@@ -53405,6 +53413,7 @@ ALL: www.filecraft.org
 ALL: www.filefortune.com
 ALL: www.filehog.com
 ALL: www.filemirror.org
+ALL: www.fileroot.blogspot.com
 ALL: www.filesaversecure.000webhostapp.com
 ALL: www.fileserver.adx1.com
 ALL: www.filesmoster.com
@@ -53709,6 +53718,7 @@ ALL: www.fpcpopunder.com
 ALL: www.fpctraffic2.com
 ALL: www.fpctraffic.com
 ALL: www.fpea.org
+ALL: www.fpvjp777.blogspot.com
 ALL: www.fqtag.com
 ALL: www.fr
 ALL: www.fr.2.cqcounter.com
@@ -53819,6 +53829,7 @@ ALL: www.freeitems19.dnset.com
 ALL: www.freeitems.dnset.com
 ALL: www.freeitemseason19.dnset.com
 ALL: www.freeitemx16.dnset.com
+ALL: www.freeiv.blogspot.com
 ALL: www.freejavascriptgames.info
 ALL: www.freejustteensite.com
 ALL: www.freelance.leadpages.co
@@ -56408,6 +56419,7 @@ ALL: www.japan.facebook-ads.adtz.com
 ALL: www.japan.inmobi.com
 ALL: www.japan.sso.adx1.com
 ALL: www.japanesevehicles.us
+ALL: www.japaniso4u.blogspot.com
 ALL: www.japan-videos.com
 ALL: www.japscat.org
 ALL: www.japtron.es
@@ -56418,8 +56430,8 @@ ALL: www.jasper.112.2o7.net
 ALL: www.jasperlabs.com
 ALL: www.jasqueline.totalh.net
 ALL: www.jastats.com
-ALL: www.jav2.me
 ALL: www.jav2lib.com
+ALL: www.jav4uload.blogspot.com
 ALL: www.jav4you.org
 ALL: www.jav007.com
 ALL: www.jav11b.com
@@ -56445,6 +56457,7 @@ ALL: www.javgo.info
 ALL: www.jav-group.com
 ALL: www.javhard.net
 ALL: www.javhunt.com
+ALL: www.javiews.com
 ALL: www.javl10.com
 ALL: www.jav-legend.com
 ALL: www.javli6.com
@@ -57657,6 +57670,7 @@ ALL: www.lokalizacja.info
 ALL: www.lol.to
 ALL: www.lolgin.microsoftinline.com
 ALL: www.lolhello.com
+ALL: www.lolihole.blogspot.com
 ALL: www.lolshock.com
 ALL: www.loltrain.com
 ALL: www.loncelothero.dnset.com
@@ -57743,6 +57757,7 @@ ALL: www.lps.leadpages.co
 ALL: www.lps.shareaholic.com
 ALL: www.lpsnmedia.net
 ALL: www.lpweb.altervista.org
+ALL: www.lrblog15.blogspot.jp
 ALL: www.lrcs.info
 ALL: www.ls.lspeed.info
 ALL: www.lsassoc.com
@@ -58895,6 +58910,7 @@ ALL: www.moviedollars.com
 ALL: www.moviedownloader.net
 ALL: www.movieeater.info
 ALL: www.moviego.org
+ALL: www.movieiso.blogspot.com
 ALL: www.movies25.com
 ALL: www.movies.data.adobedc.net
 ALL: www.moviescounters.info
@@ -67689,6 +67705,7 @@ ALL: www.worldfreemovies.com
 ALL: www.worldgravity.com
 ALL: www.worldhottestbats.com
 ALL: www.worldindata.org
+ALL: www.worldjav.net
 ALL: www.world-life.info
 ALL: www.worldlyric.com
 ALL: www.worldmathdays.com
@@ -110967,7 +110984,6 @@ ALL: 61.69.217.164
 ALL: 61.69.236.79
 ALL: 61.69.254.46
 ALL: 61.70.21.88
-ALL: 61.76.169.138
 ALL: 61.78.63.147
 ALL: 61.90.1.13
 ALL: 61.90.3.144
@@ -168241,7 +168257,6 @@ ALL: 139.59.109.202
 ALL: 139.59.115.149
 ALL: 139.59.123.163
 ALL: 139.59.124.211
-ALL: 139.59.127.29
 ALL: 139.59.138.183
 ALL: 139.59.142.169
 ALL: 139.59.142.210
