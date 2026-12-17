@@ -1,3 +1,9 @@
+ALL: origin.vi.ai
+ALL: origin.vizu.com
+ALL: origin.vp.videoplaza.tv
+ALL: origin.www.250analytics.com
+ALL: origin.www.auctiondrop.com
+ALL: origin.www.channeladvisor.com
 ALL: origin.www.mediamind.com
 ALL: origin.xtlo.net
 ALL: origin.yieldlab.de
@@ -45431,7 +45437,6 @@ ALL: ptosdimonv2.duckdns.org
 ALL: ptosexwpndhpzzuawnkotrbvby-dot-gleowayel400503.uc.r.appspot.com
 ALL: ptoushoa.com
 ALL: ptovesindo.com
-ALL: ptownav.blogspot.jp
 ALL: ptownpooch.com
 ALL: ptp4ever.net
 ALL: ptp22.com
@@ -169792,6 +169797,3 @@ ALL: us-west-2.gamma.pw.analytics.console.aws.a2z.com
 ALL: us-west-2.gamma.skywave.jetstream.advertising.a2z.com
 ALL: us-west-2.gate.aws.keen.io
 ALL: us-west-2.imp2.ads.linkedin.com
-ALL: us-west-2.imp2-dev.ads.linkedin.com
-ALL: us-west-2.instana.io
-ALL: us-west-2.new-telemetry.insights.video.a2z.com
