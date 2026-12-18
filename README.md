@@ -20,10 +20,10 @@ hosts file.
 
 ---
 
-- Version: **V2.3926.2026.12.17**
-- Total Bad domains in `hosts` file: **923,904**
-- Total Bad IP in `hosts.deny` file: **148,850**
-- Total Bad domains and IP in `superhosts.deny` file: **1,072,754**
+- Version: **V2.3928.2026.12.18**
+- Total Bad domains in `hosts` file: **924,006**
+- Total Bad IP in `hosts.deny` file: **148,849**
+- Total Bad domains and IP in `superhosts.deny` file: **1,072,855**
 
   :exclamation: **Yes you did indeed read those numbers correctly** :exclamation:
 
@@ -145,7 +145,7 @@ listed domains.
 For example, to drop all requests to certain domains or servers, adding lines
 to your `hosts` file as below will achieve this for you.
 You can create your custom hosts or simply use ours which covers you for
-well over 923,904 bad domains.
+well over 924,006 bad domains.
 
 ```
 # Block Bad Domains and Servers with Hosts File

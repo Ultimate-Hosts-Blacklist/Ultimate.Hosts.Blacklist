@@ -1,3 +1,50 @@
+ALL: usw-ca2.adsrvr.org
+ALL: usw-data.adsrvr.org
+ALL: us-wdc.img.e-planning.net
+ALL: uswdirect.adsrvr.org
+ALL: usweb.dotomi.com
+ALL: us-web-coinbas-extenstin.framer.ai
+ALL: uswebconf.mediamind.com
+ALL: us-welcome-metamsk-cdn.square.site
+ALL: us-west-1.ecs.mb.moatads.com
+ALL: us-west-1.gamma.pr.analytics.console.aws.a2z.com
+ALL: us-west-1.kops.kargo.com
+ALL: us-west-1.lb.infinity.blismedia.com
+ALL: uswest1.mobalo.com
+ALL: us-west-1.prod.pr.analytics.console.aws.a2z.com
+ALL: us-west-1.rtb.gumgum.com
+ALL: us-west-1.s2shb.ssp.yahoo.com
+ALL: us-west-1.target.aws.amazon.com
+ALL: us-west-1.ups.analytics.yahoo.com
+ALL: us-west-1b.aws.bench.cedexis.com
+ALL: us-west-1-portal.revjet.com
+ALL: us-west-1-web.ssp.yahoo.com
+ALL: us-west-1-web-oao.ssp.yahoo.com
+ALL: us-west-2.alpha.gateway.demand-tools.advertising.a2z.com
+ALL: us-west-2.alpha.testarossa.demand-tools.advertising.a2z.com
+ALL: us-west-2.awstrack.me
+ALL: us-west-2.beta.gateway.demand-tools.advertising.a2z.com
+ALL: us-west-2.beta.mads-pxy.publishers.advertising.a2z.com
+ALL: us-west-2.beta.pr.analytics.console.aws.a2z.com
+ALL: us-west-2.beta.pw.analytics.console.aws.a2z.com
+ALL: us-west-2.beta.testarossa.demand-tools.advertising.a2z.com
+ALL: us-west-2.beta.tpasp-tag-processing.advertising.a2z.com
+ALL: us-west-2.csl.apig.serverless.demo.sales.advertising.a2z.com
+ALL: us-west-2.dc.ads.linkedin.com
+ALL: us-west-2.dc-dev.ads.linkedin.com
+ALL: us-west-2.ecs.mb.moatads.com
+ALL: us-west-2.email.ads.linkedin.com
+ALL: us-west-2.event.prod.bidr.io
+ALL: us-west-2.event-canary.prod.bidr.io
+ALL: us-west-2.fls.insights.video.a2z.com
+ALL: us-west-2.gamma.fls.insights.video.a2z.com
+ALL: us-west-2.gamma.gateway.demand-tools.advertising.a2z.com
+ALL: us-west-2.gamma.new-telemetry.insights.video.a2z.com
+ALL: us-west-2.gamma.pr.analytics.console.aws.a2z.com
+ALL: us-west-2.gamma.pw.analytics.console.aws.a2z.com
+ALL: us-west-2.gamma.skywave.jetstream.advertising.a2z.com
+ALL: us-west-2.gate.aws.keen.io
+ALL: us-west-2.imp2.ads.linkedin.com
 ALL: us-west-2.imp2-dev.ads.linkedin.com
 ALL: us-west-2.instana.io
 ALL: us-west-2.new-telemetry.insights.video.a2z.com
@@ -5365,6 +5412,7 @@ ALL: viexrt01.chello.at
 ALL: vig.tynt.com
 ALL: vigamed.net
 ALL: vigapi.tynt.com
+ALL: viggie.ai
 ALL: viggodigital.affise.com
 ALL: viggodigital.g2afse.com
 ALL: viggodigital.offerstrack.net
@@ -6898,6 +6946,7 @@ ALL: vlcchealthcare.sc.omtrdc.net
 ALL: vl-cdn.showheroes.com
 ALL: vlc-icon-changer.apponic.com
 ALL: vlc-media-player-64-bit.apponic.com
+ALL: vlcmp.ru
 ALL: vlcnn.onesignal.com
 ALL: vlcstreamer.com
 ALL: vle.audigent.com
@@ -7738,6 +7787,7 @@ ALL: vocento.recs.cxense.com
 ALL: vocento.slgnt.eu
 ALL: vocerealmentesabia.gem.gbc.criteo.com
 ALL: vochtdokter.matomo.cloud
+ALL: vocie.ai
 ALL: vocusio.tapfiliate.com
 ALL: vod8x8.sp.backtrace.io
 ALL: vod24.pl
@@ -9694,6 +9744,7 @@ ALL: vytonn.pro
 ALL: vyvd.doma2.info
 ALL: vywojipytu.a78.org
 ALL: vyx5.mjt.lu
+ALL: vyxnaro.vu
 ALL: vyylcqov.cn
 ALL: vyzi.lwslepqgwqb.es
 ALL: vz7qwsk5whvoipiln.dwtreinamentos.com.br
@@ -17551,6 +17602,7 @@ ALL: windows-media-joiner.apponic.com
 ALL: windows-memory-diagnostic.apponic.com
 ALL: windows-mobile-apps.touchdownworld.cz
 ALL: windowsmobilelive.dbmvideos.com
+ALL: windowsmp.ru
 ALL: windowsphishingalert158.s3.amazonaws.com
 ALL: windowsphome.com
 ALL: windowsruntime.000webhostapp.com
@@ -47321,7 +47373,6 @@ ALL: www.avgpctuneup2019.info
 ALL: www.avidabank.com
 ALL: www.avidly.com
 ALL: www.avilagtitkai.com
-ALL: www.av-io.blogspot.com
 ALL: www.aviodg.eu
 ALL: www.avis.cm
 ALL: www.avita.net.pl
@@ -53415,7 +53466,6 @@ ALL: www.filecraft.org
 ALL: www.filefortune.com
 ALL: www.filehog.com
 ALL: www.filemirror.org
-ALL: www.fileroot.blogspot.com
 ALL: www.filesaversecure.000webhostapp.com
 ALL: www.fileserver.adx1.com
 ALL: www.filesmoster.com
@@ -53720,7 +53770,6 @@ ALL: www.fpcpopunder.com
 ALL: www.fpctraffic2.com
 ALL: www.fpctraffic.com
 ALL: www.fpea.org
-ALL: www.fpvjp777.blogspot.com
 ALL: www.fqtag.com
 ALL: www.fr
 ALL: www.fr.2.cqcounter.com
@@ -53823,7 +53872,6 @@ ALL: www.freehitwebcounters.com
 ALL: www.freehitwebsitecounter.com
 ALL: www.freeimagehosting.info
 ALL: www.freeiphonesex.info
-ALL: www.freeiso4u.blogspot.com
 ALL: www.freeitem-newpubgm.dnset.com
 ALL: www.freeitems15.dnset.com
 ALL: www.freeitems18.dnset.com
@@ -55321,7 +55369,6 @@ ALL: www.hittai.org
 ALL: www.hitx.net
 ALL: www.hiv.co.il
 ALL: www.hiverr.net
-ALL: www.hjporn.blogspot.com
 ALL: www.hkhanacademy.org
 ALL: www.hkoxlirf.com
 ALL: www.hl.7eer.net
@@ -56421,7 +56468,6 @@ ALL: www.jangoradio.com
 ALL: www.japan.facebook-ads.adtz.com
 ALL: www.japan.inmobi.com
 ALL: www.japan.sso.adx1.com
-ALL: www.japaneseidolvideo.blogspot.com
 ALL: www.japanesevehicles.us
 ALL: www.japan-videos.com
 ALL: www.japscat.org
@@ -56433,7 +56479,6 @@ ALL: www.jasper.112.2o7.net
 ALL: www.jasperlabs.com
 ALL: www.jasqueline.totalh.net
 ALL: www.jastats.com
-ALL: www.jav2.me
 ALL: www.jav2lib.com
 ALL: www.jav4me.club
 ALL: www.jav4you.org
@@ -56442,7 +56487,6 @@ ALL: www.jav11b.com
 ALL: www.jav77.com
 ALL: www.jav.re
 ALL: www.javady.com
-ALL: www.javandivforfree.blogspot.com
 ALL: www.javanenvansuriname.info
 ALL: www.javascriptobfuscator.com
 ALL: www.javbaike.com
@@ -56454,18 +56498,16 @@ ALL: www.javblog.me
 ALL: www.javblog.ws
 ALL: www.javbooks.com
 ALL: www.javbus.com
-ALL: www.javdirect.com
 ALL: www.javeal.com
-ALL: www.javeat.com
 ALL: www.jav-fan.com
 ALL: www.javfilm.tv
 ALL: www.jav-films.com
 ALL: www.javfinder.net
-ALL: www.javgate.blogspot.com
 ALL: www.javgo.info
 ALL: www.jav-group.com
 ALL: www.javhard.net
 ALL: www.javhunt.com
+ALL: www.javiews.com
 ALL: www.javl10.com
 ALL: www.jav-legend.com
 ALL: www.javli6.com
@@ -56482,6 +56524,7 @@ ALL: www.javpop.org
 ALL: www.javpron.com
 ALL: www.javsex.info
 ALL: www.javspeed.com
+ALL: www.javsuki2.blogspot.com
 ALL: www.javtag.com
 ALL: www.javtown.com
 ALL: www.jaxx.com
@@ -67712,6 +67755,7 @@ ALL: www.worldfreemovies.com
 ALL: www.worldgravity.com
 ALL: www.worldhottestbats.com
 ALL: www.worldindata.org
+ALL: www.worldjav.net
 ALL: www.world-life.info
 ALL: www.worldlyric.com
 ALL: www.worldmathdays.com
@@ -72500,6 +72544,7 @@ ALL: xml.realtime-bid.com
 ALL: xml.revenuehits.com
 ALL: xml.revrtb.com
 ALL: xml.revrtb.net
+ALL: xml.securetrackingnode.com
 ALL: xml.sedoparking.com
 ALL: xml.seekandsee.com
 ALL: xml.sp10050ebc.guided.ss-omtrdc.net
@@ -75927,6 +75972,7 @@ ALL: yanagi.co.kr
 ALL: yanaiarfi.com
 ALL: y-analytics.touchdownworld.cz
 ALL: yanddavid.sjv.io
+ALL: yandereplay.ru
 ALL: yandex.mc.yandex.ru
 ALL: yandex.net.domain.name
 ALL: yandex.ruwww.jwstream.org
@@ -76905,6 +76951,7 @@ ALL: yilfytsltbsybwf.sotreq.net
 ALL: yilker.go2affise.com
 ALL: yilton.sjv.io
 ALL: yim3eyv5.top
+ALL: yimxg25tiy.com
 ALL: ying24.diaryhub.com
 ALL: ying.hitbox.com
 ALL: yingdidatacollect.gaeadata.com
@@ -80173,6 +80220,7 @@ ALL: zh-cn.tubemogul.com
 ALL: zh-coinbase.com
 ALL: zhcrc8gwroy5.apiweb248.theappanalytics.com
 ALL: zhdanov.wwcoach.com
+ALL: zh-diskgenius.com.cn
 ALL: zhealth.infusionsoft.com
 ALL: zheaven.dnset.com
 ALL: zhefjd-winget-pejc.000webhostapp.com
@@ -116708,7 +116756,6 @@ ALL: 68.183.13.212
 ALL: 68.183.22.170
 ALL: 68.183.29.98
 ALL: 68.183.57.194
-ALL: 68.183.70.62
 ALL: 68.183.72.218
 ALL: 68.183.86.127
 ALL: 68.183.93.105
@@ -116972,7 +117019,6 @@ ALL: 69.30.250.202
 ALL: 69.30.251.58
 ALL: 69.30.251.139
 ALL: 69.30.252.42
-ALL: 69.30.255.106
 ALL: 69.30.255.186
 ALL: 69.31.16.88
 ALL: 69.31.81.57
@@ -231765,6 +231811,7 @@ ALL: 221.188.131.160
 ALL: 221.188.201.203
 ALL: 221.189.250.38
 ALL: 221.190.7.244
+ALL: 221.194.44.211
 ALL: 221.196.42.29
 ALL: 221.196.97.57
 ALL: 221.196.99.137

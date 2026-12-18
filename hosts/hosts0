@@ -34,8 +34,8 @@
 
 
 ##### Version Information #
-#### Version: V2.3926.2026.12.17
-#### Total Hosts: 923,904
+#### Version: V2.3928.2026.12.18
+#### Total Hosts: 924,006
 ##### Version Information ##
 
 # Use this file to prevent your computer or server from connecting to selected
@@ -12588,6 +12588,7 @@ fe80::1%lo0 localhost
 0.0.0.0 4ktvmagazineluiza.soundcast.me
 0.0.0.0 4ku5.adj.st
 0.0.0.0 4kv.uacportal.org
+0.0.0.0 4kvideodownloader.ru
 0.0.0.0 4kwkj1ajzhhxqutjgiod9d9ff8m.qwo231sdx.club
 0.0.0.0 4kwkwgiwnng2pixfunsc.qwo231sdx.club
 0.0.0.0 4kxl2wihtp.wusps.xyz
@@ -88487,6 +88488,7 @@ fe80::1%lo0 localhost
 0.0.0.0 a1-1.binance.com
 0.0.0.0 a11.binance.com
 0.0.0.0 a011.casalemedia.com
+0.0.0.0 a11.click
 0.0.0.0 a011.statcounter.com
 0.0.0.0 a11.terrbarux2022.my.id
 0.0.0.0 a11a7d5faf81a31bac2b2ee58575903e.serveo.net
@@ -97094,7 +97096,6 @@ fe80::1%lo0 localhost
 0.0.0.0 a.sp.gmossp-sp.jp
 0.0.0.0 a.spicetv.com
 0.0.0.0 a.spolecznosci.net
-0.0.0.0 a.squareupmessaging.com
 0.0.0.0 a.srv.adrolays.de
 0.0.0.0 a.ssets-auto.rbl.ms
 0.0.0.0 a.sspl.com.au
@@ -104677,6 +104678,7 @@ fe80::1%lo0 localhost
 0.0.0.0 account-notice.ddns.net
 0.0.0.0 account-notice-noreply-d549a.firebaseapp.com
 0.0.0.0 account-notice-noreply-d549a.web.app
+0.0.0.0 account-notif.com
 0.0.0.0 accountnotifysignin.xcvwerqr.com
 0.0.0.0 accountnow-2.firebaseapp.com
 0.0.0.0 accountnow-4.firebaseapp.com
@@ -107665,6 +107667,7 @@ fe80::1%lo0 localhost
 0.0.0.0 acronis.coinlab.biz
 0.0.0.0 acronis.mktoweb.com
 0.0.0.0 acronis-com-dot-gl494903049.wl.r.appspot.com
+0.0.0.0 acronisportal.ru
 0.0.0.0 acronissandbox2.mktoweb.com
 0.0.0.0 acron-labs.pages.dev
 0.0.0.0 acronychal-dividers.000webhostapp.com
@@ -130346,6 +130349,7 @@ fe80::1%lo0 localhost
 0.0.0.0 aide-client.skoa.li
 0.0.0.0 aide-compte-auth-aide.tips
 0.0.0.0 aide-connexion.zapto.org
+0.0.0.0 ai-deepseekapp.com.cn
 0.0.0.0 aideiade.jumpingcrab.com
 0.0.0.0 aidemy.co
 0.0.0.0 aidemy.uk
@@ -138699,7 +138703,6 @@ fe80::1%lo0 localhost
 0.0.0.0 alliances.eloqua.com
 0.0.0.0 alliances.silverpop.com
 0.0.0.0 alliancesforafrica.tk
-0.0.0.0 alliances-portes-fenetres.fr
 0.0.0.0 alliancesssg.net
 0.0.0.0 alliancesystemclub.com
 0.0.0.0 alliancetechnologyservices.com
@@ -154128,5 +154131,3 @@ fe80::1%lo0 localhost
 0.0.0.0 anrennaweb.org
 0.0.0.0 anreopmas.com
 0.0.0.0 anres.com.promakeupbyelizabeth.com
-0.0.0.0 anr-hotel.world
-0.0.0.0 anridj.clickfunnels.com
