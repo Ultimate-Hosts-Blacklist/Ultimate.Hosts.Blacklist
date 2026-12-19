@@ -1,3 +1,12 @@
+ALL: origin.advertserve.com
+ALL: origin.adx1.com
+ALL: origin.altitude-arena.com
+ALL: origin.atomex.net
+ALL: origin.bestazon.io
+ALL: origin.bkrtx.com
+ALL: origin.broadcast.pm
+ALL: origin.btstatic.com
+ALL: origin.checkout.beta.channeladvisor.com
 ALL: origin.chitika.net
 ALL: origin.chron.com
 ALL: origin.complete.channeladvisor.com
@@ -121366,6 +121375,7 @@ ALL: sport-fm-obj.adman.gr
 ALL: sportfootball.totalh.net
 ALL: sportgolf.totalh.net
 ALL: sporthero.thewhizmarketing.com
+ALL: sportiisimo.shop
 ALL: sportingbe-superbahis.bannerflow.com
 ALL: sportingbet.host.bannerflow.com
 ALL: sportingbet-affiliate.host.bannerflow.com
@@ -169817,13 +169827,3 @@ ALL: usvpn.thunderhead.com
 ALL: us-vudu-prod.videoplaza.tv
 ALL: usw1.smartadserver.com
 ALL: usw1-secure.smartadserver.com
-ALL: usw2.demdex.net
-ALL: usw2-match.justpremium.com
-ALL: usw.1rx.io
-ALL: usw.creative-serving.com
-ALL: usw.fb.adsrvr.org
-ALL: usw-ads.adsrvr.org
-ALL: uswairwaysmastercard.com
-ALL: us-warm-debt.cell.us.nr-data.net
-ALL: usw-bid-pubmatic.adsrvr.org
-ALL: usw-bid-spotx.adsrvr.org
