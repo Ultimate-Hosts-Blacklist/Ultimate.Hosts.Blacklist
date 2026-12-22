@@ -34,8 +34,8 @@
 
 
 ##### Version Information #
-#### Version: V2.3932.2026.12.20
-#### Total Hosts: 924,032
+#### Version: V2.3934.2026.12.22
+#### Total Hosts: 924,074
 ##### Version Information ##
 
 # Use this file to prevent your computer or server from connecting to selected
@@ -130963,7 +130963,6 @@
 127.0.0.1 airbalancing.ca
 127.0.0.1 airbank.cz.ssl.sc.omtrdc.net
 127.0.0.1 airbeam.gforceengcom.cloud
-127.0.0.1 airbenders.nl
 127.0.0.1 airberlinfi.widget.criteo.com
 127.0.0.1 airbit.icu
 127.0.0.1 airbitclub.com
@@ -137420,3 +137419,4 @@
 127.0.0.1 alkhebradriving.com
 127.0.0.1 alkhidmat.de
 127.0.0.1 alkhobargate.com
+127.0.0.1 alkhobraa.com
