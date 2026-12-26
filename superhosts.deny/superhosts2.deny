@@ -1,3 +1,5 @@
+ALL: dco-qa1.datamind.ru
+ALL: dco-qa2.datamind.ru
 ALL: dco-qa3.datamind.ru
 ALL: dco-reports.everesttech.net
 ALL: dco-reports-intl.everesttech.net
@@ -169125,5 +169127,3 @@ ALL: join-groupbokep.duckdns.org
 ALL: joingroup-bokep.duckdns.org
 ALL: joingroupbokep.duckdns.org
 ALL: join-groupbokep.in-net4.ga
-ALL: joingroupbokep.mypi.co
-ALL: joingroup-bokephot.000webhostapp.com

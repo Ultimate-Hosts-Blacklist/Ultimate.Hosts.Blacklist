@@ -20,10 +20,10 @@ hosts file.
 
 ---
 
-- Version: **V2.3940.2026.12.24**
+- Version: **V2.3942.2026.12.25**
 - Total Bad domains in `hosts` file: **924,066**
-- Total Bad IP in `hosts.deny` file: **148,851**
-- Total Bad domains and IP in `superhosts.deny` file: **1,072,917**
+- Total Bad IP in `hosts.deny` file: **148,852**
+- Total Bad domains and IP in `superhosts.deny` file: **1,072,918**
 
   :exclamation: **Yes you did indeed read those numbers correctly** :exclamation:
 

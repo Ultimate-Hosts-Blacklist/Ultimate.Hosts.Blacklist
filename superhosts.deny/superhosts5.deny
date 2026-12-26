@@ -1,3 +1,5 @@
+ALL: us-v10.events.data.microsoft.com
+ALL: us-v10c.events.data.microsoft.com
 ALL: us-v20.events.data.microsoft.com
 ALL: usva.ssp.tidaltv.com
 ALL: us-vacant-life.cell.us.nr-data.net
@@ -61913,7 +61915,6 @@ ALL: www.qksrv.net
 ALL: www.qksz.net
 ALL: www.qmutualportfolioacessment.000webhostapp.com
 ALL: www.qmzhijia2019.info
-ALL: www.qnjdtefk.com
 ALL: www.qoof.com
 ALL: www.qpl6.mjt.lu
 ALL: www.qq66.adj.st
@@ -99531,6 +99532,8 @@ ALL: 45.40.136.164
 ALL: 45.40.137.169
 ALL: 45.40.138.145
 ALL: 45.40.142.123
+ALL: 45.41.87.190
+ALL: 45.41.92.66
 ALL: 45.42.14.76
 ALL: 45.43.36.168
 ALL: 45.43.60.140
@@ -168373,7 +168376,6 @@ ALL: 139.59.231.97
 ALL: 139.59.235.223
 ALL: 139.59.241.179
 ALL: 139.59.245.12
-ALL: 139.59.249.0
 ALL: 139.59.249.255
 ALL: 139.59.252.6
 ALL: 139.78.120.58

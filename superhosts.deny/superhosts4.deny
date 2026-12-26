@@ -1,3 +1,6 @@
+ALL: origin-3.extole.io
+ALL: origin-3.xtlo.net
+ALL: origin-4.extole.io
 ALL: origin-4.xtlo.net
 ALL: origin-4a147d6-ui.awin.com
 ALL: origin-5.extole.io
@@ -169834,5 +169837,3 @@ ALL: us-used-gas.cell.us.nr-data.net
 ALL: us-used-piece.cell.us.nr-data.net
 ALL: us-ustrezor-log-in-faq.pages.dev
 ALL: us-v3.tracking.justpremium.com
-ALL: us-v10.events.data.microsoft.com
-ALL: us-v10c.events.data.microsoft.com
