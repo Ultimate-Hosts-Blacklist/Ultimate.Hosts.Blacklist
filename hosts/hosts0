@@ -34,8 +34,8 @@
 
 
 ##### Version Information #
-#### Version: V2.3944.2026.12.26
-#### Total Hosts: 924,066
+#### Version: V2.3946.2026.12.27
+#### Total Hosts: 924,065
 ##### Version Information ##
 
 # Use this file to prevent your computer or server from connecting to selected
@@ -112193,6 +112193,7 @@ fe80::1%lo0 localhost
 0.0.0.0 adbird.g2afse.com
 0.0.0.0 adbird.go2affise.com
 0.0.0.0 adbit.co
+0.0.0.0 adbiz.co.kr
 0.0.0.0 adbkxfyq.apps.lair.io
 0.0.0.0 adbl1.stackadapt.com
 0.0.0.0 adblade.com
@@ -154131,4 +154132,3 @@ fe80::1%lo0 localhost
 0.0.0.0 an-renew.cyou
 0.0.0.0 anrennaweb.org
 0.0.0.0 anreopmas.com
-0.0.0.0 anres.com.promakeupbyelizabeth.com

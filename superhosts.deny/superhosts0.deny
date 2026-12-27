@@ -33,8 +33,8 @@
 ### https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist/issues
 
 ##### Version Information #
-#### Version: V2.3944.2026.12.26
-#### Total Hosts and IP's: 1,072,912
+#### Version: V2.3946.2026.12.27
+#### Total Hosts and IP's: 1,072,911
 ##### Version Information ##
 
 # ##### START Super hosts.deny Block List # DO NOT EDIT #####
@@ -112171,6 +112171,7 @@ ALL: adbiq.com
 ALL: adbird.g2afse.com
 ALL: adbird.go2affise.com
 ALL: adbit.co
+ALL: adbiz.co.kr
 ALL: adbkxfyq.apps.lair.io
 ALL: adbl1.stackadapt.com
 ALL: adblade.com

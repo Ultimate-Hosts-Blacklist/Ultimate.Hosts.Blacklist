@@ -34,8 +34,8 @@
 
 
 ##### Version Information #
-#### Version: V2.3944.2026.12.26
-#### Total Hosts: 924,066
+#### Version: V2.3946.2026.12.27
+#### Total Hosts: 924,065
 ##### Version Information ##
 
 # Use this file to prevent your computer or server from connecting to selected
@@ -112189,6 +112189,7 @@
 127.0.0.1 adbird.g2afse.com
 127.0.0.1 adbird.go2affise.com
 127.0.0.1 adbit.co
+127.0.0.1 adbiz.co.kr
 127.0.0.1 adbkxfyq.apps.lair.io
 127.0.0.1 adbl1.stackadapt.com
 127.0.0.1 adblade.com
@@ -137419,4 +137420,3 @@
 127.0.0.1 alkhayarinplastic.com
 127.0.0.1 alkhebradriving.com
 127.0.0.1 alkhidmat.de
-127.0.0.1 alkhobargate.com
