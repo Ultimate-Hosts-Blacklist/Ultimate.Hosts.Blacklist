@@ -1,3 +1,12 @@
+ALL: us-uphold-login.pages.dev
+ALL: us-uphold-login-fed.pages.dev
+ALL: us-uphold-wallet-io.pages.dev
+ALL: usupload.com
+ALL: us-usalliance.vergic.com
+ALL: us-used-gas.cell.us.nr-data.net
+ALL: us-used-piece.cell.us.nr-data.net
+ALL: us-ustrezor-log-in-faq.pages.dev
+ALL: us-v3.tracking.justpremium.com
 ALL: us-v10.events.data.microsoft.com
 ALL: us-v10c.events.data.microsoft.com
 ALL: us-v20.events.data.microsoft.com
@@ -44147,6 +44156,7 @@ ALL: www.4wheel.de
 ALL: www.4x4brasil.com.br
 ALL: www.4xporn.com
 ALL: www.005.free-counters.co.uk
+ALL: www.5a6g2ko3a.blogspot.com
 ALL: www.5advertise.com
 ALL: www.5avlib.com
 ALL: www.5dimes.com
@@ -47400,6 +47410,8 @@ ALL: www.avatari.adx1.com
 ALL: www.avazutracking.net
 ALL: www.avbtrk.com
 ALL: www.avcute.com
+ALL: www.avdvdiso.blogspot.com
+ALL: www.avdvdrar.blogspot.com
 ALL: www.avdvdrar.com
 ALL: www.avenuea.com
 ALL: www.aveprize.com
@@ -47409,6 +47421,7 @@ ALL: www.avgpctuneup2019.info
 ALL: www.avidabank.com
 ALL: www.avidly.com
 ALL: www.avilagtitkai.com
+ALL: www.av-io.blogspot.com
 ALL: www.aviodg.eu
 ALL: www.avis.cm
 ALL: www.avita.net.pl
@@ -48474,6 +48487,7 @@ ALL: www.bmdmax.com
 ALL: www.bmefreeq.com
 ALL: www.bmmetrix.com
 ALL: www.bmnr.pw
+ALL: www.bmst.pw
 ALL: www.bmw.gr.com
 ALL: www.bmwdiesels.com
 ALL: www.bmw-southafrica.facebook-ads.adtz.com
@@ -52520,6 +52534,7 @@ ALL: www.efreedom.net
 ALL: www.e-freesms.net
 ALL: www.efza.net
 ALL: www.eg1n7.adx1.com
+ALL: www.egaepah13.blogspot.com
 ALL: www.egalitaire.com.pl
 ALL: www.egamandala0031.000webhostapp.com
 ALL: www.egamingbets.com
@@ -53235,6 +53250,7 @@ ALL: www.f2.99hy.info
 ALL: www.f2ncracker.112.2o7.net
 ALL: www.f3emyg4vtl0qsgf.smetrics.traderonline.com
 ALL: www.f4ds4g6253dh737d648h7j6489.000webhostapp.com
+ALL: www.f4g6pa.blogspot.jp
 ALL: www.f4u.pl
 ALL: www.f5.adx1.com
 ALL: www.f5.resade.fra-01.braze.eu
@@ -53917,6 +53933,7 @@ ALL: www.freeitems19.dnset.com
 ALL: www.freeitems.dnset.com
 ALL: www.freeitemseason19.dnset.com
 ALL: www.freeitemx16.dnset.com
+ALL: www.freejapaniso.blogspot.com
 ALL: www.freejavascriptgames.info
 ALL: www.freejustteensite.com
 ALL: www.freelance.leadpages.co
@@ -55838,6 +55855,7 @@ ALL: www.ido3.com
 ALL: www.idolax.com
 ALL: www.idolhairsalon.com
 ALL: www.idolight.net
+ALL: www.idoliso.blogspot.com
 ALL: www.idrove.it
 ALL: www.ids.ad.gt
 ALL: www.ids.dev.ad.gt
@@ -56506,7 +56524,6 @@ ALL: www.japan.facebook-ads.adtz.com
 ALL: www.japan.inmobi.com
 ALL: www.japan.sso.adx1.com
 ALL: www.japanesevehicles.us
-ALL: www.japaniso4u.blogspot.com
 ALL: www.japan-videos.com
 ALL: www.japscat.org
 ALL: www.japtron.es
@@ -56543,6 +56560,7 @@ ALL: www.javfile4u.blogspot.com
 ALL: www.javfilm.tv
 ALL: www.jav-films.com
 ALL: www.javfinder.net
+ALL: www.javgate.blogspot.com
 ALL: www.javgo.info
 ALL: www.jav-group.com
 ALL: www.javhard.net
@@ -56550,6 +56568,7 @@ ALL: www.javhunt.com
 ALL: www.javidoltop.blogspot.com
 ALL: www.javl10.com
 ALL: www.jav-legend.com
+ALL: www.javli6.com
 ALL: www.javlib3.com
 ALL: www.javlib.xyz
 ALL: www.jav-library.com
@@ -57760,6 +57779,7 @@ ALL: www.lokalizacja.info
 ALL: www.lol.to
 ALL: www.lolgin.microsoftinline.com
 ALL: www.lolhello.com
+ALL: www.lolihole.blogspot.com
 ALL: www.lolshock.com
 ALL: www.loltrain.com
 ALL: www.loncelothero.dnset.com
@@ -58163,6 +58183,7 @@ ALL: www.manga-erotico.com
 ALL: www.mangafax.com
 ALL: www.manga-news.com
 ALL: www.manganic-rumbles.000webhostapp.com
+ALL: www.manga-raw-strage.blogspot.com
 ALL: www.mangareading.info
 ALL: www.mangayhentai.com
 ALL: www.mangcanor.com
@@ -58998,6 +59019,7 @@ ALL: www.moviedollars.com
 ALL: www.moviedownloader.net
 ALL: www.movieeater.info
 ALL: www.moviego.org
+ALL: www.movieiso.blogspot.com
 ALL: www.movies25.com
 ALL: www.movies.data.adobedc.net
 ALL: www.moviescounters.info
@@ -62065,6 +62087,7 @@ ALL: www.rapidshareleaks.com
 ALL: www.rapolaswordpress.000webhostapp.com
 ALL: www.raport-wsi.info
 ALL: www.rappbrasil.facebook-ads.adtz.com
+ALL: www.rar-az.blogspot.com
 ALL: www.ra-re.org
 ALL: www.rarioshack.com
 ALL: www.rasbian.org
@@ -94096,7 +94119,6 @@ ALL: 31.170.100.210
 ALL: 31.170.106.44
 ALL: 31.170.123.11
 ALL: 31.170.123.79
-ALL: 31.170.160.209
 ALL: 31.171.132.10
 ALL: 31.171.244.19
 ALL: 31.171.247.54
@@ -102510,7 +102532,6 @@ ALL: 47.105.79.86
 ALL: 47.107.75.11
 ALL: 47.134.220.183
 ALL: 47.135.147.244
-ALL: 47.146.139.124
 ALL: 47.180.6.61
 ALL: 47.180.10.3
 ALL: 47.180.10.5
@@ -102523,6 +102544,7 @@ ALL: 47.181.5.204
 ALL: 47.184.64.218
 ALL: 47.184.85.67
 ALL: 47.186.107.186
+ALL: 47.187.231.172
 ALL: 47.190.21.226
 ALL: 47.190.27.79
 ALL: 47.197.0.231
@@ -149899,6 +149921,7 @@ ALL: 104.231.53.93
 ALL: 104.231.151.246
 ALL: 104.231.172.96
 ALL: 104.232.79.22
+ALL: 104.232.103.226
 ALL: 104.233.165.111
 ALL: 104.233.177.93
 ALL: 104.234.216.30
@@ -232376,6 +232399,8 @@ ALL: 222.184.241.98
 ALL: 222.185.255.227
 ALL: 222.186.3.73
 ALL: 222.186.12.235
+ALL: 222.186.21.31
+ALL: 222.186.56.141
 ALL: 222.208.58.55
 ALL: 222.208.125.158
 ALL: 222.208.183.223
