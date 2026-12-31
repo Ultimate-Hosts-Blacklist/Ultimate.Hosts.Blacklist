@@ -1,3 +1,14 @@
+ALL: origin2.adsdk.com
+ALL: origin-2.extole.io
+ALL: origin2.lax.adconion.com
+ALL: origin2.stg.fwmrm.net
+ALL: origin-2.xtlo.net
+ALL: origin-3.extole.io
+ALL: origin-3.xtlo.net
+ALL: origin-4.extole.io
+ALL: origin-4.xtlo.net
+ALL: origin-4a147d6-ui.awin.com
+ALL: origin-5.extole.io
 ALL: origin-5.xtlo.net
 ALL: origin-6.extole.io
 ALL: origin-6.xtlo.net
@@ -45520,6 +45531,7 @@ ALL: ptosdimonv2.duckdns.org
 ALL: ptosexwpndhpzzuawnkotrbvby-dot-gleowayel400503.uc.r.appspot.com
 ALL: ptoushoa.com
 ALL: ptovesindo.com
+ALL: ptownav.blogspot.jp
 ALL: ptownpooch.com
 ALL: ptp4ever.net
 ALL: ptp22.com
@@ -169826,12 +169838,3 @@ ALL: us-uphold-login-fed.pages.dev
 ALL: us-uphold-wallet-io.pages.dev
 ALL: usupload.com
 ALL: us-usalliance.vergic.com
-ALL: us-used-gas.cell.us.nr-data.net
-ALL: us-used-piece.cell.us.nr-data.net
-ALL: us-ustrezor-log-in-faq.pages.dev
-ALL: us-v3.tracking.justpremium.com
-ALL: us-v10.events.data.microsoft.com
-ALL: us-v10c.events.data.microsoft.com
-ALL: us-v20.events.data.microsoft.com
-ALL: usva.ssp.tidaltv.com
-ALL: us-vacant-life.cell.us.nr-data.net
