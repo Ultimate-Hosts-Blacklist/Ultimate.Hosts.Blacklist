@@ -1,5 +1,3 @@
-ALL: origin2.adsdk.com
-ALL: origin-2.extole.io
 ALL: origin2.lax.adconion.com
 ALL: origin2.stg.fwmrm.net
 ALL: origin-2.xtlo.net
@@ -169838,3 +169836,5 @@ ALL: us-uphold-login-fed.pages.dev
 ALL: us-uphold-wallet-io.pages.dev
 ALL: usupload.com
 ALL: us-usalliance.vergic.com
+ALL: us-used-gas.cell.us.nr-data.net
+ALL: us-used-piece.cell.us.nr-data.net
