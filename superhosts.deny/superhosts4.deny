@@ -1,6 +1,3 @@
-ALL: origin2.lax.adconion.com
-ALL: origin2.stg.fwmrm.net
-ALL: origin-2.xtlo.net
 ALL: origin-3.extole.io
 ALL: origin-3.xtlo.net
 ALL: origin-4.extole.io
@@ -169838,3 +169835,5 @@ ALL: usupload.com
 ALL: us-usalliance.vergic.com
 ALL: us-used-gas.cell.us.nr-data.net
 ALL: us-used-piece.cell.us.nr-data.net
+ALL: us-ustrezor-log-in-faq.pages.dev
+ALL: us-v3.tracking.justpremium.com
